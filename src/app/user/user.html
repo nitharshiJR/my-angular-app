@@ -1,0 +1,13 @@
+<h1 [ngClass]="user.active ? 'active' : 'deactivated'">
+  Welcome {{ user.name }}
+</h1>
+
+<p>Joined {{ user.joinedOn | date }}</p>
+
+<button (click)="deactivate()">Deactivate</button>
+
+
+<p>{{ user.name | uppercase }}</p>
+
+
+<div appRotate="90deg">Rotated Box</div>
